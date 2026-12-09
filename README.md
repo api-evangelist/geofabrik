@@ -90,11 +90,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Geofabrik Agentic Access](https://apis.io/agentic-access/geofabrik/geofabrik-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (2)
 
 The data models the API reads and writes.
 
 - [Geofabrik Extract Index](https://apis.io/schemas/geofabrik/geofabrik-extract-index/)
+- [ExtractIndexNoGeom](https://apis.io/schemas/geofabrik/geofabrik-extract-index-no-geom/)
 
 #### JSON-LD (1)
 
@@ -121,11 +122,12 @@ Postman and Open Collection request collections.
 - [Geofabrik Download Downloads API](https://apis.io/collections/geofabrik/open-geofabrik-downloads-api/)
 - [Geofabrik Download Downloads Index API](https://apis.io/collections/geofabrik/open-geofabrik-index-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Geofabrik — jsonschema rules](https://apis.io/rules/geofabrik/geofabrik-jsonschema-spectral-rules/)
+- [Geofabrik API Rules](https://apis.io/rules/geofabrik/geofabrik-rules/)
 
 #### Security (1)
 
@@ -157,23 +159,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.geofabrik.de)
 - [Documentation](https://download.geofabrik.de/technical.html)
+- [Getting started](https://dev.overpass-api.de/overpass-doc/de/more_info/setup.html)
 - [Pricing](https://www.geofabrik.de/data/overpass-api.html)
 - [Blog](https://blog.geofabrik.de)
 
 ## API Evangelist rating
 
-**Kin Score 27.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 54.1 |
+| Contract quality | 59.8 |
 | Contract governance | 9.8 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -184,7 +187,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | — |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -196,8 +199,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/geofabrik/](https://apis.io/providers/geofabrik/).
 
